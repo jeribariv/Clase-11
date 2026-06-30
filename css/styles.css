@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.contenedor {
+    display: flex;       
+    flex-wrap: wrap;     
+    justify-content: center;
+    gap: 25px;           
+}
+
+.caja {
+    width: 140px;
+    height: 140px;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    transition: transform 0.3s ease, opacity 0.3s ease, background-color 0.3s ease;
+}
+
+.bloque-translate { background-color: #3498db; }
+.bloque-rotate    { background-color: #e74c3c; }
+.bloque-scale     { background-color: #2ecc71; }
+.bloque-skew      { background-color: #9b59b6; }
+
+
+.bloque-opacity { 
+    background-color: #f1c40f; 
+    opacity: 0.5; 
+}
+
+.bloque-rgba { 
+    background-color: rgba(52, 73, 94, 0.4); 
+    color: #2c3e50;
+}
+/* 1. Elemento con translate() */
+.bloque-translate:hover {
+    transform: translateY(-15px);
+}
+/* 2. Elemento con rotate() */
+.bloque-rotate:hover {
+    transform: rotate(45deg);
+}
+/* 3. Elemento con scale() */
+.bloque-scale:hover {
+    transform: scale(1.2);
+}
+/* 4. Elemento con skew() */
+.bloque-skew:hover {
+    transform: skewX(-15deg);
+}
+
+.bloque-opacity:hover {
+    opacity: 1;
+}
+
+.bloque-rgba:hover {
+    background-color: rgba(52, 73, 94, 1);
+    color: white;
+}

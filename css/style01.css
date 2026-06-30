@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(234, 240, 241);
+    margin: 40px;
+}
+
+.recuadro1 {
+    background-color: #aa0;
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+}
+.recuadro1:hover {   
+    /* transform: translate(25px, -10px); */
+    /* transform: translateX(130px); */
+    /* transform: translateY(-25px); */
+    /* transform: rotate(-360deg); */
+    /* transform: scale(0.8, -0.5); */
+
+
+    /*transform: skew(15deg, -20deg);*/
+    transform: rotate(15deg) scale(0.9,0.6)
+                translate(10px,10px) skew(5deg,5deg);
+opacity: 0.3;
+    transition: 5s;
+}

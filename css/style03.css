@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: rgb(234, 240, 241);
+    margin: 40px;
+}
+.cuadrado {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transition: all 10s; 
+}
+div{
+    display: inline-block;
+}
+.cuadrado:hover {
+    width: 300px;
+    height: 300px;
+    opacity: 0.3;
+    border-radius: 20px;
+    transform: rotate(360deg); 
+}
